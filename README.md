@@ -1,84 +1,56 @@
-# MaTask - Smart Task Management App
+# DetikClone - Aplikasi Portal Berita
 
-Aplikasi Android berbasis Kotlin yang dirancang untuk membantu pengguna mencatat, mengatur, dan menyelesaikan tugas harian secara lebih terorganisir dengan sinkronisasi cloud real-time.
+Aplikasi berita berbasis Android Kotlin yang terinspirasi dari detikcom. Aplikasi ini memungkinkan pengguna untuk membaca, menambah, dan menghapus berita, dengan dukungan sinkronisasi cloud secara real-time.
 
-Proyek ini dikembangkan untuk memenuhi Tugas Besar / Ujian Akhir Semester (UAS) Mata Kuliah Aplikasi Mobile 2.
+Proyek ini dikembangkan untuk memenuhi Tugas Besar / Ujian Akhir Semester (UAS) Mata Kuliah Pemrograman Aplikasi Mobile.
 
 ## 👤 Identitas Pengembang
-
-- **Nama 1:** Muhammad Taufiq Hidayat (2304411858) | 5F RPL 2
-- **Prodi:** Informatika - Universitas Cokroaminoto Palopo
-- **Tahun:** 2026
+*   **Nama:** Muhammad Taufiq Hidayat (2304411858)
+*   **Kelas:** 5F RPL 2
+*   **Prodi:** Informatika - Universitas Cokroaminoto Palopo
+*   **Tahun:** 2024
 
 ## 📱 Deskripsi Aplikasi
-
-- **Nama Aplikasi:** MaTask
-- **Aplikasi Rujukan:** [Google Tasks](https://play.google.com/store/apps/details?id=com.google.android.apps.tasks&pcampaignid=web_share)
-- **MaTask** adalah aplikasi manajemen tugas yang memungkinkan pengguna untuk mengelola daftar pekerjaan mereka dalam berbagai kategori. Aplikasi ini mendukung fitur unggulan seperti **Offline Persistence** (tetap bisa input saat tidak ada internet) dan **Real-time Sync** (data otomatis sama di semua perangkat dengan satu akun). Selain itu, terdapat sistem pengingat cerdas yang akan memberi notifikasi saat tugas mendekati batas waktu (H-1 hingga detik deadline).
+*   **Nama Aplikasi:** DetikClone
+*   **Aplikasi Rujukan:** [detikcom](https://play.google.com/store/apps/details?id=com.detik.app)
+*   **DetikClone** adalah aplikasi portal berita yang memungkinkan pengguna untuk menjelajahi berita dalam berbagai kategori. Aplikasi ini mendukung fitur-fitur unggulan seperti otentikasi pengguna (Email & Google Sign-In) dan manajemen konten berita yang terhubung dengan database cloud, lengkap dengan notifikasi untuk berita terbaru.
 
 ## 🛠️ Teknologi & Tools
-
-- **Bahasa:** Kotlin
-- **IDE:** Android Studio (Ladybug / Koala)
-- **Database:** Firebase Firestore (Real-time Cloud Database)
-- **Otentikasi:** Firebase Authentication (Email & Password)
-- **Penyimpanan Lokal:** Firestore Offline Persistence
-- **Minimum SDK:** Android 7.0 (Nougat)
+*   **Bahasa:** Kotlin
+*   **IDE:** Android Studio (Hedgehog / Iguana)
+*   **Database:** Firebase Realtime Database
+*   **Otentikasi:** Firebase Authentication (Email/Password & Google Sign-In)
+*   **Penyimpanan File:** Firebase Storage
+*   **Minimum SDK:** Android 7.0 (Nougat)
 
 ## ✅ Fitur & Checklist Ujian (CRUD + Fragment)
-
 Aplikasi ini telah memenuhi seluruh kriteria kelulusan UAS:
 
 ### 1. Otentikasi User (Firebase Auth)
-
-- ✔️ Login & Register aman menggunakan Email.
-- ✔️ Auto-login (sesi tersimpan) sehingga user tidak perlu login berulang kali.
+- ✔️ **Login & Register** aman menggunakan Email/Password dan Google Sign-In.
+- ✔️ **Auto-login** (sesi tersimpan) sehingga pengguna tidak perlu login berulang kali.
+- ✔️ **Logout** yang membersihkan sesi Firebase dan Google Sign-In.
 
 ### 2. Database & CRUD (Create, Read, Update, Delete)
-
-- ✔️ **Create (Input):** Menambah tugas baru dengan batas waktu, deskripsi, dan kategori melalui Add Task BottomSheet.
-- ✔️ **Read (Tampil):** Menampilkan daftar tugas berdasarkan kategori, daftar Favorit, dan tab khusus tugas **Lewat Waktu (Overdue)**.
-- ✔️ **Update (Edit):** Mengubah judul, deskripsi, status selesai, atau memindahkan tugas antar kategori.
-- ✔️ **Delete (Hapus):** Menghapus tugas secara permanen dari database dengan dialog konfirmasi.
+- ✔️ **Create (Input):** Menambah berita baru (judul & konten) melalui halaman khusus yang diakses via Floating Action Button.
+- ✔️ **Read (Tampil):** Menampilkan daftar berita secara real-time dari Firebase di halaman utama.
+- ✔️ **Delete (Hapus):** Menghapus berita secara permanen dari database melalui tombol hapus pada setiap item berita.
 
 ### 3. Komponen Android
-
-- ✔️ **Fragment:** Menggunakan Fragment untuk menampilkan daftar tugas pada setiap kategori (ViewPager2 + TabLayout).
-- ✔️ **Intent:** Perpindahan antar halaman (Splash -> Login -> Home -> Detail).
-- ✔️ **RecyclerView:** List tugas yang responsif dengan dukungan fitur _Drag and Drop_ untuk mengatur urutan.
-- ✔️ **Notification (AlarmManager):** Notifikasi otomatis berbunyi sejak H-1 deadline hingga waktu habis, lengkap dengan tombol aksi langsung (Ditandai Selesai / Jadwal Ulang).
-
-## 📸 Screenshots
-
-Berikut adalah dokumentasi tampilan aplikasi:
-
-|              Login               |            Dashboard (Home)            |               List Tugas               |
-| :------------------------------: | :------------------------------------: | :------------------------------------: |
-| ![Login](screenshots/Login.jpeg) | ![Dashboard](screenshots/Explore.jpeg) | ![List Tugas](screenshots/Daftar.jpeg) |
-|        _(Halaman Login)_         |        _(Beranda/Daftar Tugas)_        |            _(Daftar Tugas)_            |
-
-|                   Tambah Tugas                    |                Tambah Kategori                |                 Detail Tugas                  |
-| :-----------------------------------------------: | :-------------------------------------------: | :-------------------------------------------: |
-| ![Tambah Tugas](screenshots/Tambah%20Berita.jpeg) | ![Tambah Kategori](screenshots/Kategori.jpeg) | ![Detail Tugas](screenshots/Rekomendasi.jpeg) |
-|                  _(Form Tambah)_                  |               _(Form Kategori)_               |               _(Detail & Edit)_               |
-
-|        Notifikasi Pengingat        |               Profil               |                       Tentang                        |
-| :--------------------------------: | :--------------------------------: | :--------------------------------------------------: |
-| ![Notif](screenshots/Populer.jpeg) | ![Profil](screenshots/Profil.jpeg) | ![Tentang](screenshots/Login%20Via%20Google%20.jpeg) |
-|       _(Pengingat Deadline)_       |         _(Halaman Profil)_         |                 _(Tentang Aplikasi)_                 |
-
-_(Catatan: Semua gambar tersimpan di folder 'screenshots')_
+- ✔️ **Fragment:** Menggunakan arsitektur Single-Activity dengan multiple Fragment untuk setiap halaman utama (Home, Explore, Category, Video, Profile).
+- ✔️ **Intent:** Perpindahan antar `Activity` (Splash -> Main -> Login/Register/Create Article).
+- ✔️ **RecyclerView:** Digunakan secara ekstensif untuk menampilkan daftar berita yang dinamis.
+- ✔️ **Service & Notification:** Sebuah `Service` berjalan di latar belakang untuk mendengarkan berita baru dan memunculkan **notifikasi** secara real-time.
+- ✔️ **ViewPager2 + TabLayout:** Digunakan di halaman "Home" untuk navigasi berita berdasarkan kategori.
 
 ## 🚀 Cara Menjalankan Aplikasi
-
-1.  **Clone** repository ini ke laptop Anda:
+1.  **Clone** repository ini ke komputer Anda:
     ```bash
     git clone https://github.com/dayataja07/detikclone.git
     ```
 2.  Buka project di **Android Studio**.
-3.  Pastikan file `google-services.json` (Firebase) sudah terhubung.
-4.  **Sync Gradle** dan jalankan (**Run**) pada Emulator atau HP Fisik.
+3.  Pastikan file `google-services.json` Anda yang valid sudah ditempatkan di dalam folder `app/`.
+4.  **Sync Gradle** dan jalankan (**Run**) pada Emulator atau perangkat Android fisik.
 
 ---
-
-**Copyright © 2026 [Muhammad Taufiq Hidayat]. All Rights Reserved.**
+**Copyright © 2024 [Muhammad Taufiq Hidayat]. All Rights Reserved.**
