@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Dark Theme Palette -->
+    <color name="dark_background">#121212</color> <!-- Primary background -->
+    <color name="dark_surface">#1E1E1E</color> <!-- Surfaces like cards, toolbars -->
+    <color name="dark_primary_text">#E1E1E1</color> <!-- High-emphasis text -->
+    <color name="dark_secondary_text">#B3B3B3</color> <!-- Medium-emphasis text -->
+    <color name="dark_accent">#BB86FC</color> <!-- Accent color for buttons, tabs, etc. -->
+    <color name="dark_icon_tint">#B3B3B3</color> <!-- Tint for inactive icons -->
+</resources>

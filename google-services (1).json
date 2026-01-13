@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "310326156140",
+    "project_id": "detikcom-3085a",
+    "storage_bucket": "detikcom-3085a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:310326156140:android:78c108b72aff38c65b7149",
+        "android_client_info": {
+          "package_name": "com.example.detikclone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSrC4HoJRiT8Aafw2RAYtOqp2Gkizvrwg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
